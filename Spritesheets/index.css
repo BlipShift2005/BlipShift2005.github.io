@@ -1,0 +1,15 @@
+* {
+	image-rendering: pixelated;
+}
+
+.content {
+	position: absolute;
+	width: 80%;
+	height: 99%;
+	margins: auto;
+
+	left: 10%;
+	right: 10%;
+
+	background-color: #111111;
+}
