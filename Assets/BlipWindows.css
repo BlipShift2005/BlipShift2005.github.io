@@ -23,6 +23,11 @@
 	src: url("Fonts/AKDPixel.ttf");
 }
 
+@font-face {
+	font-family: "Retro";
+	src: url("Fonts/BigBlue.ttf");
+}
+
 :root {
 	--window-background-color: #ee4488;
 
@@ -96,6 +101,51 @@
 	border-image-width: 16px;
 	border-image-repeat: repeat;
 	border-image-outset: 0px 8px 0px 8px;
+}
+
+#aboutsuporma-window .blipwindow-header {
+	cursor: move;
+	display: flex;
+	overflow: show;
+	justify-content: space-between;
+	align-items: center;
+	width: 100%;
+	height: 32px;
+
+	background-color: #fc5454;
+
+	border-bottom: 2px solid black;
+
+	border-image-source: none;
+}
+
+#aboutsuporma-window {
+	position: absolute;
+
+	min-width: 320px;
+	min-height: 240px;
+	z-index: 1000;
+	resize: both;
+	overflow: hidden;
+
+	border-image-source: none;
+
+	border: 2px solid black;
+
+	background-color: white;
+	background-clip: padding-box;
+
+	display: none;
+
+	font-family: "Retro";
+}
+
+#aboutsuporma-window.active {
+	z-index: 1001;
+}
+
+#aboutsuporma-window.visible {
+	display: block;
 }
 
 
@@ -187,6 +237,18 @@
 
 .max-button:hover {
 	background-image: url("Graphics/Windows/Maximize/Hover.png");
+}
+
+#aboutsuporma-window .close-button {
+	background-image: url("Graphics/Windows/Soup/Close.png");
+	width: 28px;
+	height: 28px;
+}
+
+#aboutsuporma-window .max-button {
+	background-image: url("Graphics/Windows/Soup/Max.png");
+	width: 28px;
+	height: 28px;
 }
 
 /* Buttons */
